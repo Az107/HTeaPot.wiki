@@ -1,5 +1,3 @@
-# Configuration
-
 HTeaPot can be configured via a **TOML** configuration file. Below is an example configuration and explanation of each option available.
 
 ---

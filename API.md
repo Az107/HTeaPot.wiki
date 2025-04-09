@@ -1,5 +1,3 @@
-# API
-
 HteaPot can be used as a library as well.
 It intends to be easy to setup but powerfull in what matters
 

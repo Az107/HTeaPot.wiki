@@ -20,8 +20,8 @@ It powers projects like:
 
 ## 📄 Documentation Overview
 
-- [Configuration](Configuration.md) – Settings and server options
-- [API Reference](api.md) – Public API exposed by HTeaPot
+- [Configuration](Configuration) – Settings and server options
+- [API Reference](api) – Public API exposed by HTeaPot
 - [Internal Architecture](internal-architecture.md) – How it works under the hood
 
 ---

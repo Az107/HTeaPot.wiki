@@ -22,7 +22,7 @@ It powers projects like:
 
 - [Configuration](Configuration) – Settings and server options
 - [API Reference](api) – Public API exposed by HTeaPot
-- [Internal Architecture](internal-architecture.md) – How it works under the hood
+- [Internal Architecture]() – How it works under the hood - WIP
 
 ---
 
@@ -40,4 +40,4 @@ This makes it a great choice for learning, embedded systems, or high-performance
 
 ## 🛠 Contributions
 
-We welcome contributions! Just make sure to read our [Contributor Guidelines](Contributing.md) first.
+We welcome contributions! Just make sure to read our [Contributor Guidelines](Contributing) first.

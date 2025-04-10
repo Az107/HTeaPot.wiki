@@ -40,4 +40,4 @@ This makes it a great choice for learning, embedded systems, or high-performance
 
 ## 🛠 Contributions
 
-We welcome contributions! Just make sure to read our [Contributor Guidelines](CONTRIBUTING.md) first.
+We welcome contributions! Just make sure to read our [Contributor Guidelines](Contributing.md) first.

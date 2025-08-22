@@ -48,6 +48,9 @@ Each call to sender.send(...) pushes data directly to the client.
 ### Hteapot::new(host: &str, port: u16)
 Creates a new HTTP server bound to the given host and port.
 
+### Hteapot::new_threaded(address: &str, port: u16, threads: u16)
+Similar to `new` but allows multiple thread workers
+
 ### Hteapot::listen(handler: impl Fn(HttpRequest) -> impl Into<HttpResponseType>)
 Starts the HTTP server and handles all incoming requests with the given closure.
 

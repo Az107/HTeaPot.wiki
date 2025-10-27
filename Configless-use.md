@@ -13,8 +13,6 @@ or
 This command starts a simple HTTP server on port 8080, serving the contents of the given folder (or the specified file if a file path is provided).
 
 ## Proxy
-> ⚠️ This feature is still a work in progress and will be available starting from version *0.6.5*.
-> You can try this version in the prerelease section of GitHub  
 
 ```bash
  hteapot --proxy
